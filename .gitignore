@@ -35,3 +35,4 @@
 
 /node_modules
 /config/environment_variables.yml
+config.bat
